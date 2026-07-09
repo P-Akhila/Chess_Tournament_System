@@ -1,0 +1,174 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Background Image */
+
+body{
+    background-image:url("../images/player.jpg");
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+/* Form Container */
+
+.container{
+    width:450px;
+    margin:40px auto;
+    background:rgba(255,255,255,0.75);
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.5);
+}
+
+/* Player List Container */
+
+.player-list{
+    width:90%;
+    max-width:1000px;
+    margin:40px auto;
+    background:rgba(255,255,255,0.75);
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.5);
+}
+
+/* Heading */
+
+h2{
+    text-align:center;
+    color:#0D47A1;
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+/* Form */
+
+form p{
+    margin-bottom:15px;
+}
+
+/* Labels */
+
+label{
+    display:block;
+    margin-bottom:5px;
+    font-weight:bold;
+    color:#000000;
+    font-size:18px;
+}
+
+/* Input Fields */
+
+input,
+select{
+    width:100%;
+    padding:10px;
+    border:1px solid #999;
+    border-radius:6px;
+    font-size:15px;
+    background:white;
+}
+
+input:focus,
+select:focus{
+    outline:none;
+    border-color:#4CAF50;
+    box-shadow:0 0 5px #4CAF50;
+}
+
+/* Button */
+
+button{
+    width:100%;
+    padding:12px;
+    background:#4CAF50;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#2E7D32;
+}
+
+/* Top Button */
+
+.top{
+    display:flex;
+    justify-content:flex-end;
+    margin-bottom:20px;
+}
+
+.btn{
+    background:#1976D2;
+    color:white;
+    padding:10px 20px;
+    text-decoration:none;
+    border-radius:6px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#0D47A1;
+}
+
+/* Table */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th{
+    background:#1565C0;
+    color:white;
+    padding:12px;
+}
+
+table td{
+    padding:12px;
+    text-align:center;
+    color:#000;
+    border-bottom:1px solid #ccc;
+}
+
+table tr:nth-child(even){
+    background:rgba(255,255,255,0.4);
+}
+
+table tr:hover{
+    background:rgba(255,255,255,0.6);
+}
+
+/* Edit */
+
+.edit{
+    color:#1565C0;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.edit:hover{
+    color:#0D47A1;
+}
+
+/* Delete */
+
+.delete{
+    color:#D32F2F;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.delete:hover{
+    color:#B71C1C;
+}

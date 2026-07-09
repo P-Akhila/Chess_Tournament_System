@@ -1,0 +1,78 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background-image:url("../images/ranking.jpg");
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    min-height:100vh;
+}
+
+.container{
+    width:80%;
+    max-width:900px;
+    margin:40px auto;
+    padding:30px;
+
+    background:rgba(0,0,0,0.65);
+
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.4);
+}
+
+h2{
+    text-align:center;
+    color:white;
+    margin-bottom:30px;
+    font-size:32px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th{
+    background:#1565C0;
+    color:white;
+    padding:15px;
+}
+
+table td{
+    color:white;
+    padding:15px;
+    text-align:center;
+    border-bottom:1px solid rgba(255,255,255,0.2);
+}
+
+table tr:nth-child(even){
+    background:rgba(255,255,255,0.08);
+}
+
+table tr:hover{
+    background:rgba(255,255,255,0.15);
+}
+
+.rank1{
+    color:gold;
+    font-weight:bold;
+    font-size:20px;
+}
+
+.rank2{
+    color:silver;
+    font-weight:bold;
+    font-size:20px;
+}
+
+.rank3{
+    color:#cd7f32;
+    font-weight:bold;
+    font-size:20px;
+}

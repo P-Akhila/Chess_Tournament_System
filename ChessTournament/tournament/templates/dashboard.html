@@ -1,0 +1,48 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chess Tournament Dashboard</title>
+
+    <link rel="stylesheet" href="{% static 'css/dashboard.css' %}">
+</head>
+
+<body>
+
+<h1>Chess Tournament Management System</h1>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Player Management</h2>
+
+        <a href="{% url 'add_player' %}">Add Player</a>
+
+        <a href="{% url 'player_list' %}">View Players</a>
+    </div>
+
+    <div class="card">
+        <h2>Tournament Management</h2>
+
+        <a href="{% url 'add_tournament' %}">Add Tournament</a>
+
+        <a href="{% url 'tournament_list' %}">View Tournaments</a>
+    </div>
+
+    <div class="card">
+        <h2>Match Management</h2>
+
+        <a href="{% url 'match_list' %}">View Matches</a>
+    </div>
+
+    <div class="card">
+        <h2>Rankings</h2>
+
+        <a href="{% url 'rankings' %}">View Rankings</a>
+    </div>
+
+</div>
+
+</body>
+</html>

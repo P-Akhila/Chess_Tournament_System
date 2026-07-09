@@ -1,0 +1,23 @@
+{% load static %}
+
+<html>
+<head>
+    <title>Add Player</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/player.css' %}">
+</head>
+<body>
+
+<div class="container">
+    <h2>Add Player</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Save Player</button>
+    </form>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,63 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Match Results</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/match.css' %}">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Match Results</h2>
+
+
+     <a href="{% url 'rankings' %}" class="btn">
+        View Final Rankings
+    </a><br><br>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Tournament</th>
+                <th>Player 1</th>
+                <th>Player 2</th>
+                <th>Winner</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+        {% for match in matches %}
+
+            <tr>
+
+                <td>{{ match.id }}</td>
+                <td>{{ match.tournament.name }}</td>
+                <td>{{ match.player1.name }}</td>
+                <td>{{ match.player2.name }}</td>
+                <td>{{ match.winner.name }}</td>
+
+            </tr>
+
+        {% empty %}
+
+            <tr>
+                <td colspan="5">No Matches Found</td>
+            </tr>
+
+        {% endfor %}
+
+        </tbody>
+
+    </table>
+
+</div>
+
+</body>
+</html>
